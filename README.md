@@ -1,6 +1,6 @@
 # yt-dl
 
-CLI em C para baixar vídeos e áudios do YouTube por ID, salvando direto no diretório `HOME`.
+Ferramenta de linha de comando em C para baixar vídeos e áudios do YouTube por ID, salvando direto no diretório `HOME`.
 
 Funciona em Linux/Unix com `gcc`, `yt-dlp` e `ffmpeg`.
 
@@ -48,6 +48,3 @@ Baixar vários vídeos convertidos para MP4 ou ver a ajuda:
 * `-u, --update` — Atualiza o backend de download
 * `-v, --version` — Exibe versões do programa e do backend
 * `-h, --help` — Exibe ajuda e sai
-```
-
-```
