@@ -6,7 +6,7 @@
 
 // Nome e versão do programa
 //==========================
-#define NOME_PROG "baixa_midia"
+#define NOME_PROG "yt-dl"
 #define VER_PROG "1.0"
 
 // Configurações e ferramenta externa
