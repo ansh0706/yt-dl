@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
+#include <signal.h>
 
 // Nome e versão do programa
 //==========================
@@ -89,9 +90,19 @@ void baixar_item(const char *fmt_arg, const char *id_vid) {
 	}
 }
 
-// Fluxo principal do programa
-//============================
+// Trata o encerramento pelo teclado
+//==================================
+void sair(int sinal) {
+	printf("\n\nDownload cancelado pelo usuario.\n");
+	printf("Obrigado por usar o %s v%s!\n", NOME_PROG, VER_PROG);
+	(void)sinal;
+	exit(0);
+}
+
+// Fluxo principal
+//================
 int main(int argc, char *argv[]) {
+	signal(SIGINT, sair);
 	char *home;
 	int i;
 	int total;
