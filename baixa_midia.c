@@ -3,10 +3,13 @@
 #include <string.h>
 #include <unistd.h>
 
-// Configurações do programa e ferramenta externa
+// Nome e versão do programa
 //==============================================
 #define NOME_PROG "baixa_midia"
 #define VER_PROG "1.0"
+
+// Configurações e ferramenta externa
+//==============================================
 #define FERRAMENTA "yt-dlp"
 #define TAM_BUF 1024
 
