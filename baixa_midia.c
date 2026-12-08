@@ -51,7 +51,7 @@ void cabecalho(void) {
 	}
 
 	printf("================================================\n");
-	printf("# %s - %s #\n", NOME_PROG, FERRAMENTA);
+	printf("%s v%s                 [Ctrl+C] Para cancelar\n", NOME_PROG, VER_PROG);
 	printf("================================================\n");
 	printf("Requer %s e ffmpeg instalados no sistema.\n", FERRAMENTA);
 	printf("Destino: %s\n\n", dir_atual);
