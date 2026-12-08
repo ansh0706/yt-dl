@@ -4,18 +4,18 @@
 #include <unistd.h>
 
 // Nome e versão do programa
-//==============================================
+//==========================
 #define NOME_PROG "baixa_midia"
 #define VER_PROG "1.0"
 
 // Configurações e ferramenta externa
-//==============================================
+//===================================
 #define FERRAMENTA "yt-dlp"
 #define TAM_BUF 1024
 
 // Exibe o menu de ajuda
 //======================
-void ajuda(void) {
+void help(void) {
 	printf("%s: Download de videos e musicas com %s\n", NOME_PROG, FERRAMENTA);
 	printf("---------------------------------------------------------\n");
 	printf("Uso: %s [Formato] [ID do video] ...\n\n", NOME_PROG);
@@ -136,6 +136,6 @@ int main(int argc, char *argv[]) {
 	}
 
 // Encerra o programa sem erros
-//==============================================
+//=============================
 	return 0;
 }
