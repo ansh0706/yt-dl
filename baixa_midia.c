@@ -135,5 +135,7 @@ int main(int argc, char *argv[]) {
 		baixar_item(argv[1], argv[i]);
 	}
 
+// Encerra o programa sem erros
+//==============================================
 	return 0;
 }
