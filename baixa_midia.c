@@ -55,7 +55,7 @@ void cabecalho(void) {
 	}
 
 	printf("=========================================\n");
-	printf("%s v%s                 					  [Ctrl+C] Cancelar\n", NOME_PROG);
+	printf("%s v%s                 					  [Ctrl+C] Cancelar\n", NOME_PROG, VER_PROG);
 	printf("=========================================\n");
 	printf("Requer %s e ffmpeg instalados no sistema.\n", FERRAMENTA);
 	printf("Destino: %s\n\n", dir_atual);
@@ -94,7 +94,7 @@ void baixar_item(const char *fmt_arg, const char *id_vid) {
 //==================================
 void sair(int sinal) {
 	printf("\n\nDownload cancelado pelo usuario.\n");
-	printf("Obrigado por usar o %s!\n", NOME_PROG);
+	printf("Obrigado por usar o %s v%s!\n", NOME_PROG, VER_PROG);
 	(void)sinal;
 	exit(0);
 }
